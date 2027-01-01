@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentKoll</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+
+<body>
+
+    <header class="header">
+    <a href="#overview" class="header__logo">StudentKoll</a>
+
+    <nav class="header__nav" aria-label="Huvudmeny">
+        <a href="#overview">Översikt</a>
+        <a href="#budget">Budget</a>
+        <a href="#expenses">Utgifter</a>
+    </nav>
+</header>
+
+   <main class="main">
+
+    <!-- Översiktsvy -->
+    <section id="overview" class="view">
+        <h1>Din ekonomi</h1>
+        <div id="overview-content"></div>
+    </section>
+
+    <!-- Budgetvy -->
+    <section id="budget" class="view" hidden>
+        <h1>Planera din budget</h1>
+        <div id="budget-content"></div>
+    </section>
+
+    <!-- Utgiftsvy -->
+    <section id="expenses" class="view" hidden>
+        <h1>Registrera utgifter</h1>
+        <div id="expenses-content"></div>
+    </section>
+
+</main>
+
+   <!-- Sidfot -->
+<footer class="footer">
+    <p>&copy; 2027 StudentKoll</p>
+    <p>För en enklare studentekonomi.</p>
+</footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
